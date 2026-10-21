@@ -9,11 +9,11 @@ else:
     k = 0.012
 m = float(input("Введите массу m: "))
 w1 = float(input("Введите начальную влажность w1: "))
-while True:
+w2=w1
+while w2>=w1:
     w2 = float(input("Введите конечную влажность w2 (меньше w1): "))
-    if w2<w1:
-        break
-    print ("Ошибка: w2 должна быть меньше w1")
+    if w2 >= w1:
+        print ("Ошибка: w2 должна быть меньше w1")
 t = float(input("Введите температуру t: "))
 mw = m*(w1-w2) / (100-w2)
 tau = (1 / k) * math.log(w1/w2)
